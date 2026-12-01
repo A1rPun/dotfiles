@@ -142,5 +142,5 @@ worktree_delete() {
   git worktree list \
     | cut --delimiter=' ' -f1 \
     | fzf --multi --print0 --scheme=path --preview="git -C {} status" \
-    | xargs -0 git worktree remove
+    | xargs -0 -I {} git worktree remove --force {}
 }

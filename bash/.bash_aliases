@@ -29,7 +29,7 @@ alias cleardns='dscacheutil -flushcache; killall -HUP mDNSResponder; say DNS Cle
 alias environment="printenv | fzf"
 # Queries
 alias qf="find . | grep"
-alias qp="ps faux | grep"
+alias qp="ps faux | fzf"
 alias qt="grep -C 2 -R"
 alias qw="xprop | grep WM_CLASS"
 alias qs="\du -sh"
